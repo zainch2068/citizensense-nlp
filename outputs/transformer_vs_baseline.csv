@@ -1,0 +1,5 @@
+model,accuracy,macro_f1
+TF-IDF + Logistic Regression,0.938,0.938
+Zero-shot mDeBERTa (no training),0.500,0.449
+
+Zero-shot accuracy by language: English 0.596, Roman Urdu 0.261 (80 test samples; run in Google Colab)

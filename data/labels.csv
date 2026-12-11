@@ -1,0 +1,16 @@
+task,class_id,label
+category,0,Education
+category,1,Electricity
+category,2,General
+category,3,Health
+category,4,Roads / Infrastructure
+category,5,Sanitation
+category,6,Traffic
+category,7,Water Supply
+sentiment,0,Negative
+sentiment,1,Neutral
+sentiment,2,Positive
+priority,0,Low
+priority,1,Medium
+priority,2,High
+priority,3,Urgent

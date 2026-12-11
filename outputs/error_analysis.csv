@@ -1,0 +1,17 @@
+text_sample,actual_label,predicted_label,confidence,error_type,possible_reason
+I WANT TO REPORT THAT DENGUE CASES ARE RISING IN OUR STREET IN OUR AREA SINCE YESTERDAY. IT IS AN EMERGENCY,Health,Sanitation,0.256,Wrong category,Few similar training examples / Roman Urdu vocabulary not seen
+bachon ke liye class mein desk nahi hain aur saath mein masroof chowk pe koi warden nahi,Education,Traffic,0.4,Wrong category,Text mentions two issues (multi-label case)
+help,General,Electricity,0.149,Wrong category,Very short text with few keywords
+"the road is clear of encroachments now, good work",Traffic,Roads / Infrastructure,0.557,Wrong category,Few similar training examples / Roman Urdu vocabulary not seen
+"the area looks very clean now, thanks to the team",Sanitation,Health,0.19,Wrong category,Few similar training examples / Roman Urdu vocabulary not seen
+the boundary wall of the park has collapsed and also the tube well is not working,Roads / Infrastructure,Water Supply,0.546,Wrong category,Text mentions two issues (multi-label case)
+we are getting contaminated water and also our link road has cracks everywhere see photo http://bit.ly/bca112,Water Supply,Roads / Infrastructure,0.362,Wrong category,Text mentions two issues (multi-label case)
+please respond,General,General,0.208,Correct but low confidence,Very short text with few keywords
+"Mohtaram, ambulance bohat der se aayi bazaar ke paas kal se. Bachon ki jaan ko khatra hai",Health,Health,0.231,Correct but low confidence,Few similar training examples / Roman Urdu vocabulary not seen
+ambulance bohat der se aayi hamare mohallay mein kal se. Ye emergency hai,Health,Health,0.301,Correct but low confidence,Few similar training examples / Roman Urdu vocabulary not seen
+potholes,Roads / Infrastructure,Roads / Infrastructure,0.316,Correct but low confidence,Very short text with few keywords
+jam,Traffic,Traffic,0.322,Correct but low confidence,Very short text with few keywords
+Road is broken and water is standing.,Roads / Infrastructure,Roads / Infrastructure,0.433,Correct but low confidence,Word 'water/pani' pulls towards Water Supply
+No electricity since morning.,Electricity,Electricity,0.879,Correct (hard case from task brief),"Short text, but key word (electricity/hospital/garbage) seen in training"
+Hospital staff was rude.,Health,Health,0.621,Correct (hard case from task brief),"Short text, but key word (electricity/hospital/garbage) seen in training"
+Garbage is not collected.,Sanitation,Sanitation,0.744,Correct (hard case from task brief),"Short text, but key word (electricity/hospital/garbage) seen in training"

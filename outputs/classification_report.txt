@@ -1,0 +1,49 @@
+CitizenSense - classification reports (test set)
+
+Baseline model comparison (validation):
+                  model  val_accuracy  val_macro_f1
+    Logistic Regression         0.883         0.880
+             Linear SVM         0.874         0.870
+          Random Forest         0.838         0.834
+Multinomial Naive Bayes         0.829         0.824
+
+=== CATEGORY (TF-IDF + Logistic Regression) ===
+accuracy=0.938 macro-F1=0.938
+                        precision    recall  f1-score   support
+
+             Education      1.000     0.923     0.960        13
+           Electricity      0.938     1.000     0.968        15
+               General      1.000     0.923     0.960        13
+                Health      0.929     0.929     0.929        14
+Roads / Infrastructure      0.857     0.923     0.889        13
+            Sanitation      0.933     0.933     0.933        15
+               Traffic      0.929     0.929     0.929        14
+          Water Supply      0.933     0.933     0.933        15
+
+              accuracy                          0.938       112
+             macro avg      0.940     0.937     0.938       112
+          weighted avg      0.939     0.938     0.938       112
+
+=== SENTIMENT ===
+              precision    recall  f1-score   support
+
+    Negative      0.989     0.979     0.984        94
+     Neutral      0.933     1.000     0.966        14
+    Positive      0.750     0.750     0.750         4
+
+    accuracy                          0.973       112
+   macro avg      0.891     0.910     0.900       112
+weighted avg      0.974     0.973     0.973       112
+
+=== PRIORITY ===
+              precision    recall  f1-score   support
+
+         Low      0.615     0.667     0.640        24
+      Medium      0.697     0.605     0.648        38
+        High      0.939     0.939     0.939        33
+      Urgent      0.850     1.000     0.919        17
+
+    accuracy                          0.777       112
+   macro avg      0.775     0.803     0.787       112
+weighted avg      0.774     0.777     0.773       112
+
